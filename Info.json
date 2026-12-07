@@ -1,0 +1,12 @@
+{
+  "Id": "CombatSavePlus",
+  "DisplayName": "战斗中存档增强 (Combat Save Plus)",
+  "Author": "Anorexia16",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.23.0",
+  "Requirements": [],
+  "AssemblyName": "CombatSavePlus.dll",
+  "EntryMethod": "CombatSavePlus.Main.Load",
+  "HomePage": "https://github.com/Anorexia16/WotR-CombatSavePlus",
+  "Repository": "https://raw.githubusercontent.com/Anorexia16/WotR-CombatSavePlus/main/Repository.json"
+}
